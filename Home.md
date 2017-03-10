@@ -19,6 +19,7 @@ Welcome to the FunnyEngine wiki!
 * All the resource should be loaded asynchronously.
 * Use Asio as the network middleware
 * The project using CMake as build tool
+* This engine uses *.ini as configuration files
 
 
 
