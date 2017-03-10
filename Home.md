@@ -18,6 +18,7 @@ Welcome to the FunnyEngine wiki!
 * This engine has an editor which will be made by QT
 * All the resource should be loaded asynchronously.
 * Use Asio as the network middleware
+* The project using CMake as build tool
 
 
 
